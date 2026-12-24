@@ -1,2 +1,9 @@
-gradio
+gradio[oauth]
 requests
+pandas
+openpyxl
+pypdf
+ddgs
+langchain-core
+langchain-google-genai
+langgraph
