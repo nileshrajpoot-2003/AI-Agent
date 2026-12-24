@@ -33,6 +33,16 @@ Built as the final project of the [Hugging Face Agents Course](https://huggingfa
 | 🎯 **Exact-match answers** | Prompt forces a bare final answer, as the grader requires |
 | 🛡️ **Never crashes mid-run** | Every tool catches errors and returns a readable message |
 
+## 🏆 Results
+
+| Benchmark | Score | Date |
+| --- | --- | --- |
+| Hugging Face Agents Course, final challenge (GAIA subset) | **35%** | 24 Dec 2026 |
+
+The course certificate requires 30% or higher. The score is recorded in the public
+[`agents-course/unit4-students-scores`](https://huggingface.co/datasets/agents-course/unit4-students-scores)
+dataset under the username `nilesh-2003`.
+
 ## 🧠 How it works
 
 ```mermaid
