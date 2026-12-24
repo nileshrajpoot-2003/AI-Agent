@@ -1,16 +1,3 @@
----
-title: GAIA Benchmark AI Agent
-emoji: 🕵🏻‍♂️
-colorFrom: indigo
-colorTo: indigo
-sdk: gradio
-sdk_version: 5.25.2
-app_file: app.py
-pinned: false
-hf_oauth: true
-hf_oauth_expiration_minutes: 480
----
-
 # 🕵️ GAIA Benchmark AI Agent
 
 A tool-using AI agent that reasons, searches, reads files and even "sees" images
